@@ -1,0 +1,38 @@
+# Операционная система
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Временные файлы
+*.tmp
+*.temp
+*.log
+
+# Большие медиа-файлы (если нужны)
+# *.mp4
+# *.mov
+# *.avi
+
+# Node modules (если будут использоваться)
+node_modules/
+package-lock.json
+
+# Резервные копии
+*.bak
+*.backup
+
+# Заметки
+NOTES.md
+TODO.md
+
